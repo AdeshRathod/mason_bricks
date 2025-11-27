@@ -1,0 +1,4 @@
+name: onboarding-3step
+description: Three step onboarding
+vars:
+  - app_display_name

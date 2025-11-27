@@ -1,0 +1,14 @@
+name: base-app
+description: Base Flutter app scaffold
+version: 0.1.0
+vars:
+  - app_name
+  - app_display_name
+  - package_name
+  - primary_color
+  - primary_color_no_hash
+  - secondary_color
+  - include_onboarding
+  - include_splash
+  - state_management
+  - dev_mock
